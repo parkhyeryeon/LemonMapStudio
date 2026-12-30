@@ -1,0 +1,1415 @@
+{
+  "format": "lemon-map-studio",
+  "version": 2,
+  "canvas": [
+    1280,
+    1280
+  ],
+  "document": {
+    "version": 1,
+    "name": "광진점",
+    "address": "서울 광진구 아차산로 345 래미안프리미어팰리스 101동 111,112호",
+    "station": "구의역",
+    "lines": "2",
+    "subway": "1번 출구에서 도보 약 7분",
+    "parking": "건물 지하 1층 주차 가능 (무료 2시간)\n주차 시 차량 번호 등록 필수",
+    "buses": [
+      {
+        "numbers": "2224, 2227, 3220",
+        "stop": "자양사거리 정류장 하차"
+      }
+    ],
+    "theme": "paper",
+    "elements": [
+      {
+        "id": "el-my9iot0p-2573",
+        "type": "text",
+        "name": "지점 제목",
+        "x": 1231,
+        "y": 62,
+        "w": 200,
+        "h": 51.8,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "text": "광진점",
+        "fontSize": 52,
+        "weight": 700,
+        "align": "end",
+        "font": "sans",
+        "bind": "title",
+        "brandRole": "title",
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "el-my9iot0p-2625",
+        "type": "text",
+        "name": "주소 한 줄",
+        "x": 625,
+        "y": 798,
+        "w": 200,
+        "h": 36.4,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "text": "광진점  |  서울 광진구 아차산로 345 래미안프리미어팰리스 101동 111,112호",
+        "fontSize": 39,
+        "weight": 700,
+        "align": "middle",
+        "font": "sans",
+        "bind": "address",
+        "brandRole": "address",
+        "fixed": true,
+        "zone": "fixed",
+        "manualUnlock": true,
+        "customPosition": true
+      },
+      {
+        "id": "el-my9iot0p-2626",
+        "type": "rect",
+        "name": "안내 구분선",
+        "x": 46,
+        "y": 878,
+        "w": 1182,
+        "h": 1,
+        "color": "#bdbdbd",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "el-my9iot0p-2627",
+        "type": "text",
+        "name": "오시는 길 제목",
+        "x": 47,
+        "y": 901,
+        "w": 200,
+        "h": 37.8,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "text": "| 오시는 길 |",
+        "fontSize": 29,
+        "weight": 400,
+        "align": "start",
+        "font": "sans",
+        "brandRole": "section",
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "el-my9iot0p-2628",
+        "type": "text",
+        "name": "지하철 제목",
+        "x": 72,
+        "y": 951,
+        "w": 200,
+        "h": 33.599999999999994,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "text": "● 지하철 이용시",
+        "fontSize": 26,
+        "weight": 500,
+        "align": "start",
+        "font": "sans",
+        "brandRole": "heading",
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "el-my9iot0p-2631",
+        "type": "text",
+        "name": "지하철 안내",
+        "x": 159,
+        "y": 1008,
+        "w": 200,
+        "h": 32.199999999999996,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "text": "1번 출구에서 도보 약 7분",
+        "fontSize": 25,
+        "weight": 400,
+        "align": "start",
+        "font": "sans",
+        "bind": "subway",
+        "brandRole": "body",
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "el-my9iot0p-2632",
+        "type": "text",
+        "name": "주차 제목",
+        "x": 73,
+        "y": 1100,
+        "w": 200,
+        "h": 33.599999999999994,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "text": "주차",
+        "fontSize": 26,
+        "weight": 500,
+        "align": "start",
+        "font": "sans",
+        "brandRole": "heading",
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "el-my9iot0p-2634",
+        "type": "text",
+        "name": "주차 안내",
+        "x": 73,
+        "y": 1145,
+        "w": 200,
+        "h": 32.199999999999996,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "text": "건물 지하 1층 주차 가능 (무료 2시간)\n주차 시 차량 번호 등록 필수",
+        "fontSize": 25,
+        "weight": 400,
+        "align": "start",
+        "font": "sans",
+        "bind": "parking",
+        "brandRole": "body",
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "el-my9iot0p-2635",
+        "type": "text",
+        "name": "버스 제목",
+        "x": 671,
+        "y": 951,
+        "w": 200,
+        "h": 33.599999999999994,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "text": "● 버스 이용시",
+        "fontSize": 26,
+        "weight": 500,
+        "align": "start",
+        "font": "sans",
+        "brandRole": "heading",
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "el-my9i3pmf-149",
+        "type": "pin",
+        "name": "제목 핀",
+        "x": 1044,
+        "y": 49,
+        "w": 39,
+        "h": 56,
+        "color": "#e56812",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "fixed": false,
+        "zone": "fixed",
+        "iconEditable": true,
+        "customPosition": true
+      },
+      {
+        "id": "el-my9i3pmf-206",
+        "type": "badge",
+        "name": "지하철 노선 배지",
+        "x": 67,
+        "y": 1006,
+        "w": 30,
+        "h": 30,
+        "color": "#00a84d",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "text": "2",
+        "bind": "line1",
+        "fixed": false,
+        "zone": "fixed",
+        "iconEditable": true,
+        "customPosition": true,
+        "hidden": false
+      },
+      {
+        "id": "el-my9i3pmf-207",
+        "type": "badge",
+        "name": "지하철 두 번째 노선",
+        "x": 719,
+        "y": 1006,
+        "w": 30,
+        "h": 30,
+        "color": "#777777",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "text": "",
+        "bind": "line2",
+        "hidden": true,
+        "fixed": false,
+        "zone": "fixed",
+        "iconEditable": true
+      },
+      {
+        "id": "el-my9i3pmf-210",
+        "type": "parking",
+        "name": "주차 안내 아이콘",
+        "x": 869,
+        "y": 951,
+        "w": 29,
+        "h": 29,
+        "color": "#777777",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "fixed": false,
+        "zone": "fixed",
+        "iconEditable": true
+      },
+      {
+        "id": "el-my9ipcjz-2645",
+        "type": "text",
+        "name": "버스 1 번호",
+        "x": 675,
+        "y": 990,
+        "w": 520,
+        "h": 32,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "bind": "bus:0:numbers",
+        "text": "2224, 2227, 3220",
+        "fontSize": 30,
+        "weight": 700,
+        "font": "sans",
+        "align": "start",
+        "brandRole": "busNumbers",
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "el-my9ipcjz-2646",
+        "type": "text",
+        "name": "버스 1 안내",
+        "x": 675,
+        "y": 1025,
+        "w": 520,
+        "h": 45,
+        "color": "#5c5c5c",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": true,
+        "bind": "bus:0:stop",
+        "text": "자양사거리 정류장 하차",
+        "fontSize": 25,
+        "weight": 400,
+        "font": "sans",
+        "align": "start",
+        "brandRole": "body",
+        "fixed": true,
+        "zone": "fixed"
+      },
+      {
+        "id": "gw-1",
+        "name": "일반 도로",
+        "type": "rect",
+        "x": 62,
+        "y": 150,
+        "w": 1156,
+        "h": 578,
+        "color": "#ffffff",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-2",
+        "name": "자양로",
+        "type": "polygon",
+        "x": 735.1899109792284,
+        "y": 150,
+        "w": 167.22551928783383,
+        "h": 578,
+        "color": "#fbf3bc",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            76.32344213649851,
+            0
+          ],
+          [
+            101.19287833827893,
+            287.77369165487977
+          ],
+          [
+            167.22551928783383,
+            578
+          ],
+          [
+            79.75370919881306,
+            578
+          ],
+          [
+            24.011869436201778,
+            313.93493635077795
+          ]
+        ]
+      },
+      {
+        "id": "gw-3",
+        "name": "건물 블록 1",
+        "type": "polygon",
+        "x": 62,
+        "y": 150,
+        "w": 258.1275964391691,
+        "h": 153.6973125884017,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            258.1275964391691,
+            0
+          ],
+          [
+            152.64688427299703,
+            153.6973125884017
+          ],
+          [
+            0,
+            90.74681753889675
+          ]
+        ]
+      },
+      {
+        "id": "gw-4",
+        "name": "건물 블록 2",
+        "type": "polygon",
+        "x": 62,
+        "y": 264.45544554455444,
+        "w": 277.8516320474777,
+        "h": 183.94625176803396,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            277.8516320474777,
+            115.27298444130128
+          ],
+          [
+            252.98219584569733,
+            183.94625176803396
+          ],
+          [
+            0,
+            107.91513437057992
+          ]
+        ]
+      },
+      {
+        "id": "gw-5",
+        "name": "건물 블록 3",
+        "type": "polygon",
+        "x": 234.37091988130564,
+        "y": 150,
+        "w": 324.160237388724,
+        "h": 344.1838755304102,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            112.34124629080118,
+            0
+          ],
+          [
+            324.160237388724,
+            0
+          ],
+          [
+            240.1186943620178,
+            344.1838755304102
+          ],
+          [
+            101.19287833827893,
+            302.4893917963225
+          ],
+          [
+            128.63501483679525,
+            219.91796322489392
+          ],
+          [
+            0,
+            163.50777934936352
+          ]
+        ]
+      },
+      {
+        "id": "gw-6",
+        "name": "건물 블록 4",
+        "type": "polygon",
+        "x": 537.0919881305638,
+        "y": 150,
+        "w": 195.52522255192878,
+        "h": 180.6760961810467,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            45.45103857566765,
+            0
+          ],
+          [
+            179.23145400593472,
+            0
+          ],
+          [
+            195.52522255192878,
+            180.6760961810467
+          ],
+          [
+            0,
+            180.6760961810467
+          ]
+        ]
+      },
+      {
+        "id": "gw-7",
+        "name": "건물 블록 5",
+        "type": "polygon",
+        "x": 495.9287833827893,
+        "y": 349.47949080622345,
+        "w": 253.83976261127594,
+        "h": 217.46534653465346,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            36.875370919881306,
+            0
+          ],
+          [
+            238.40356083086053,
+            0
+          ],
+          [
+            253.83976261127594,
+            179.85855728429988
+          ],
+          [
+            225.540059347181,
+            217.46534653465346
+          ],
+          [
+            0,
+            150.42715700141443
+          ]
+        ]
+      },
+      {
+        "id": "gw-8",
+        "name": "건물 블록 6",
+        "type": "polygon",
+        "x": 826.9495548961424,
+        "y": 150,
+        "w": 180.08902077151333,
+        "h": 246.8967468175389,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            165.51038575667656,
+            0
+          ],
+          [
+            180.08902077151333,
+            197.02687411598302
+          ],
+          [
+            24.011869436201778,
+            246.8967468175389
+          ]
+        ]
+      },
+      {
+        "id": "gw-9",
+        "name": "건물 블록 7",
+        "type": "polygon",
+        "x": 1012.1839762611276,
+        "y": 150,
+        "w": 205.8160237388724,
+        "h": 190.4865629420085,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            205.8160237388724,
+            0
+          ],
+          [
+            205.8160237388724,
+            132.44130127298445
+          ],
+          [
+            15.43620178041543,
+            190.4865629420085
+          ]
+        ]
+      },
+      {
+        "id": "gw-10",
+        "name": "건물 블록 8",
+        "type": "polygon",
+        "x": 854.3916913946588,
+        "y": 369.9179632248939,
+        "w": 194.66765578635014,
+        "h": 193.75671852899578,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            49.86987270155587
+          ],
+          [
+            155.21958456973294,
+            0
+          ],
+          [
+            194.66765578635014,
+            149.60961810466762
+          ],
+          [
+            42.02077151335311,
+            193.75671852899578
+          ]
+        ]
+      },
+      {
+        "id": "gw-11",
+        "name": "건물 블록 9",
+        "type": "polygon",
+        "x": 1028.4777448071218,
+        "y": 305.3323903818954,
+        "w": 189.52225519287833,
+        "h": 210.1074964639321,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            58.86280056577087
+          ],
+          [
+            189.52225519287833,
+            0
+          ],
+          [
+            189.52225519287833,
+            164.32531824611033
+          ],
+          [
+            41.16320474777448,
+            210.1074964639321
+          ]
+        ]
+      },
+      {
+        "id": "gw-12",
+        "name": "건물 블록 10",
+        "type": "polygon",
+        "x": 62,
+        "y": 465.57001414427157,
+        "w": 249.55192878338278,
+        "h": 262.42998585572843,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            249.55192878338278,
+            75.21357850070721
+          ],
+          [
+            183.5192878338279,
+            262.42998585572843
+          ],
+          [
+            0,
+            262.42998585572843
+          ]
+        ]
+      },
+      {
+        "id": "gw-13",
+        "name": "건물 블록 11",
+        "type": "polygon",
+        "x": 269.53115727002967,
+        "y": 546.5063649222066,
+        "w": 518.8278931750741,
+        "h": 181.4936350777935,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            64.31750741839762,
+            0
+          ],
+          [
+            505.96439169139467,
+            135.71145685997172
+          ],
+          [
+            518.8278931750741,
+            181.4936350777935
+          ],
+          [
+            0,
+            181.4936350777935
+          ]
+        ]
+      },
+      {
+        "id": "gw-14",
+        "name": "건물 블록 12",
+        "type": "polygon",
+        "x": 908.4183976261128,
+        "y": 585.7482319660537,
+        "w": 309.5816023738872,
+        "h": 142.25176803394626,
+        "color": "#d9d9d9",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            87.47666195190948
+          ],
+          [
+            309.5816023738872,
+            0
+          ],
+          [
+            309.5816023738872,
+            142.25176803394626
+          ],
+          [
+            13.72106824925816,
+            142.25176803394626
+          ]
+        ]
+      },
+      {
+        "id": "gw-15",
+        "name": "현대하이엘",
+        "type": "text",
+        "x": 621.13353115727,
+        "y": 223.57850070721358,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "현대하이엘",
+        "brandRole": "mapLabel",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-16",
+        "name": "광진아크로텔",
+        "type": "text",
+        "x": 636.5697329376854,
+        "y": 417.33521923620935,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "광진아크로텔",
+        "brandRole": "mapLabel",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-17",
+        "name": "스타벅스",
+        "type": "text",
+        "x": 624.5637982195846,
+        "y": 474.5629420084866,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "스타벅스",
+        "brandRole": "mapLabel",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-18",
+        "name": "투썸플레이스",
+        "type": "text",
+        "x": 910.9910979228487,
+        "y": 257.91513437057995,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "투썸플레이스",
+        "brandRole": "mapLabel",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-19",
+        "name": "크레신타워3",
+        "type": "text",
+        "x": 952.1543026706231,
+        "y": 465.57001414427157,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "크레신타워3",
+        "brandRole": "mapLabel",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-20",
+        "name": "리마크빌구의\n아파트",
+        "type": "text",
+        "x": 1128.813056379822,
+        "y": 380.54596888260255,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "리마크빌구의\n아파트",
+        "brandRole": "mapLabel",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-21",
+        "name": "우리은행",
+        "type": "text",
+        "x": 583.4005934718101,
+        "y": 656.874115983027,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "우리은행",
+        "brandRole": "mapLabel",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-22",
+        "name": "다이소",
+        "type": "text",
+        "x": 1040.4836795252227,
+        "y": 672.4073550212164,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "다이소",
+        "brandRole": "mapLabel",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-23",
+        "name": "래미안프리미어\n팰리스아파트",
+        "type": "text",
+        "x": 403.3115727002967,
+        "y": 194.14710042432816,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "래미안프리미어\n팰리스아파트",
+        "brandRole": "buildingName",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-24",
+        "name": "자\n양\n로",
+        "type": "text",
+        "x": 799.5074183976261,
+        "y": 366.6478076379067,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "자\n양\n로",
+        "brandRole": "road",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-25",
+        "name": "자양사거리",
+        "type": "text",
+        "x": 837.240356083086,
+        "y": 638.0707213578501,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "자양사거리",
+        "brandRole": "road",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-26",
+        "name": "아차산로",
+        "type": "text",
+        "x": 188.06231454005933,
+        "y": 447.5841584158416,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 17,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "아차산로",
+        "brandRole": "road",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-27",
+        "name": "횡단보도",
+        "type": "crosswalk",
+        "x": 767.7774480712166,
+        "y": 560.4045261669024,
+        "w": 67.74777448071217,
+        "h": 17.985855728429986,
+        "color": "#d9d9d9",
+        "rotation": -3,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-28",
+        "name": "횡단보도",
+        "type": "crosswalk",
+        "x": 808.0830860534124,
+        "y": 675.6775106082036,
+        "w": 67.74777448071217,
+        "h": 17.985855728429986,
+        "color": "#d9d9d9",
+        "rotation": -4,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-29",
+        "name": "횡단보도",
+        "type": "crosswalk",
+        "x": 748.053412462908,
+        "y": 590.6534653465346,
+        "w": 67.74777448071217,
+        "h": 17.985855728429986,
+        "color": "#d9d9d9",
+        "rotation": 79,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-30",
+        "name": "횡단보도",
+        "type": "crosswalk",
+        "x": 892.1246290801187,
+        "y": 580.8429985855728,
+        "w": 67.74777448071217,
+        "h": 17.985855728429986,
+        "color": "#d9d9d9",
+        "rotation": 78,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-31",
+        "name": "버스정류장",
+        "type": "bus",
+        "x": 570.5370919881306,
+        "y": 528.5205091937765,
+        "w": 21.439169139465875,
+        "h": 21.256011315417258,
+        "color": "#3880ef",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-32",
+        "name": "버스정류장",
+        "type": "bus",
+        "x": 526.8011869436202,
+        "y": 581.6605374823197,
+        "w": 21.439169139465875,
+        "h": 21.256011315417258,
+        "color": "#3880ef",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-33",
+        "name": "버스정류장",
+        "type": "bus",
+        "x": 1007.8961424332343,
+        "y": 534.2432814710043,
+        "w": 21.439169139465875,
+        "h": 21.256011315417258,
+        "color": "#3880ef",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-34",
+        "name": "버스정류장",
+        "type": "bus",
+        "x": 1067.925816023739,
+        "y": 601.2814710042433,
+        "w": 21.439169139465875,
+        "h": 21.256011315417258,
+        "color": "#3880ef",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-35",
+        "name": "2호선",
+        "type": "pathline",
+        "x": 74.00593471810089,
+        "y": 419.7878359264498,
+        "w": 1131.1305637982196,
+        "h": 197.02687411598302,
+        "color": "#00a84d",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            614.0178041543027,
+            183.12871287128712
+          ],
+          [
+            692.9139465875371,
+            197.02687411598302
+          ],
+          [
+            777.8130563798219,
+            197.02687411598302
+          ],
+          [
+            830.9821958456973,
+            188.85148514851485
+          ],
+          [
+            1131.1305637982196,
+            100.55728429985857
+          ]
+        ],
+        "strokeWidth": 26
+      },
+      {
+        "id": "gw-36",
+        "name": "2호선",
+        "type": "text",
+        "x": 422.17804154302667,
+        "y": 513.8048090523339,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": 16,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "2호선",
+        "brandRole": "station",
+        "font": "sans",
+        "align": "middle"
+      },
+      {
+        "id": "gw-37",
+        "name": "1번 출구 연결",
+        "type": "pathline",
+        "x": 1097.0830860534124,
+        "y": 477.8330975954738,
+        "w": 118.34421364985162,
+        "h": 67.03818953323903,
+        "color": "#00a84d",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            24.869436201780413,
+            67.03818953323903
+          ],
+          [
+            0,
+            34.336633663366335
+          ],
+          [
+            118.34421364985162,
+            0
+          ]
+        ],
+        "strokeWidth": 5
+      },
+      {
+        "id": "gw-38",
+        "name": "4번 출구 연결",
+        "type": "pathline",
+        "x": 1133.9584569732938,
+        "y": 542.4186704384724,
+        "w": 81.46884272997032,
+        "h": 36.78925035360679,
+        "color": "#00a84d",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            19.724035608308604,
+            36.78925035360679
+          ],
+          [
+            81.46884272997032,
+            18.803394625176804
+          ]
+        ],
+        "strokeWidth": 5
+      },
+      {
+        "id": "gw-39",
+        "name": "구의역 승강장",
+        "type": "polygon",
+        "x": 1070.4985163204747,
+        "y": 503.994342291372,
+        "w": 145.78635014836794,
+        "h": 74.3960396039604,
+        "color": "#00a84d",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "points": [
+          [
+            0,
+            39.24186704384724
+          ],
+          [
+            132.06528189910978,
+            0
+          ],
+          [
+            145.78635014836794,
+            34.336633663366335
+          ],
+          [
+            12.863501483679524,
+            74.3960396039604
+          ]
+        ]
+      },
+      {
+        "id": "gw-40",
+        "name": "2호선 역 표시",
+        "type": "station",
+        "x": 1089.3649851632047,
+        "y": 540.7835926449789,
+        "w": 24.869436201780413,
+        "h": 24.526166902404526,
+        "color": "#00a84d",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "2"
+      },
+      {
+        "id": "gw-41",
+        "name": "구의역",
+        "type": "text",
+        "x": 1143.3916913946587,
+        "y": 529.3380480905233,
+        "w": 128.63501483679525,
+        "h": 24.526166902404526,
+        "color": "#626262",
+        "rotation": -17,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "구의역",
+        "brandRole": "station",
+        "font": "sans",
+        "align": "middle",
+        "bind": "station"
+      },
+      {
+        "id": "gw-42",
+        "name": "1번 출구",
+        "type": "exit",
+        "x": 1084.219584569733,
+        "y": 499.9066478076379,
+        "w": 25.72700296735905,
+        "h": 24.526166902404526,
+        "color": "#ffe581",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "1"
+      },
+      {
+        "id": "gw-43",
+        "name": "4번 출구",
+        "type": "exit",
+        "x": 1140.818991097923,
+        "y": 566.944837340877,
+        "w": 25.72700296735905,
+        "h": 24.526166902404526,
+        "color": "#ffe581",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "4"
+      },
+      {
+        "id": "gw-44",
+        "name": "매장 박스",
+        "type": "rect",
+        "x": 290.1127596439169,
+        "y": 308.6025459688826,
+        "w": 128.63501483679525,
+        "h": 88.2942008486563,
+        "color": "#e98240",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "role": "shop",
+        "brandRole": "storeBlock"
+      },
+      {
+        "id": "gw-45",
+        "name": "매장명",
+        "type": "text",
+        "x": 354.43026706231456,
+        "y": 342.1216407355021,
+        "w": 120.0593471810089,
+        "h": 32.701555869872706,
+        "color": "#ffffff",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map",
+        "text": "광진점",
+        "bind": "shopTitle",
+        "align": "middle",
+        "brandRole": "store"
+      },
+      {
+        "id": "gw-46",
+        "name": "매장 핀",
+        "type": "pin",
+        "x": 333.8486646884273,
+        "y": 262.002828854314,
+        "w": 41.16320474777448,
+        "h": 59.68033946251768,
+        "color": "#df690b",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-47",
+        "name": "매장 입구",
+        "type": "entrance",
+        "x": 341.566765578635,
+        "y": 376.45827439886847,
+        "w": 25.72700296735905,
+        "h": 20.43847241867044,
+        "color": "#ffffff",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-48",
+        "name": "주차장",
+        "type": "parking",
+        "x": 477.06231454005933,
+        "y": 310.23762376237624,
+        "w": 27.44213649851632,
+        "h": 27.796322489391798,
+        "color": "#e31b23",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      },
+      {
+        "id": "gw-49",
+        "name": "주차장 화살표",
+        "type": "arrow",
+        "x": 471.0593471810089,
+        "y": 257.91513437057995,
+        "w": 36.01780415430267,
+        "h": 49.86987270155587,
+        "color": "#e31b23",
+        "rotation": 0,
+        "opacity": 1,
+        "locked": false,
+        "zone": "map"
+      }
+    ],
+    "stylesLocked": true,
+    "lastAnalysisWarnings": [],
+    "footerLayout": "subway-left"
+  }
+}
